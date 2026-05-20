@@ -1,4 +1,4 @@
-package entity
+package timestamps
 
 import "time"
 
